@@ -7,3 +7,4 @@ supabase/functions/.env
 /.agents/
 /.codex/
 /.supabase/
+/.vercel/
